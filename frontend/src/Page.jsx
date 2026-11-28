@@ -12,7 +12,8 @@ import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 
 const Page = () => {
-  const [menuOpen, setMenuOpen] = useState(false);
+  
+const [menuOpen, setMenuOpen] = useState(false);
   const [themeMode, setThemeMode] = useState(false);
 
   function darkMode() {
@@ -32,6 +33,7 @@ const Page = () => {
   }, []);
 
   return (
+    <>
     <div className={themeMode ? "light-mode" : ""}>
       <nav className="nav-bar">
         <div>
@@ -89,6 +91,7 @@ const Page = () => {
 
       <Footer />
     </div>
+    </>
   );
 };
 

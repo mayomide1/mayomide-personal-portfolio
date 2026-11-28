@@ -30,7 +30,7 @@ const Home = () => {
           <img src={profile_pic} />
         </div>
         <p className="about-text text">
-          <div className="dot"></div>Available for work
+          <span className="dot"></span> Available for work
         </p>
         <Socials />
       </div>
