@@ -1,7 +1,7 @@
 import React from "react";
 import "../css/About.css";
 import { FaRegHeart, FaLightbulb, FaUser } from "react-icons/fa";
-import { FaCode,} from "react-icons/fa6";
+import { FaCode } from "react-icons/fa6";
 import { VscIssueDraft } from "react-icons/vsc";
 
 const About = () => {
@@ -19,13 +19,24 @@ const About = () => {
       <div className="about-container">
         <div className="left">
           <p>
-            I'm a frontend developer with a passion for building clean,
-            responsive web experiences. I build with HTML, CSS, JavaScript and
-            React and I'm always learning, always improving. <br />
-            <br />I care deeply about writing code that is not just functional
-            but also readable and maintainable. When I'm not coding, I'm
-            exploring new technologies and working on personal projects that
-            keep me sharp.
+            I'm a full stack developer who loves building clean, responsive web
+            experiences from front to back. I work across the entire stack —
+            HTML, CSS, JavaScript, and React on the frontend, with Node.js,
+            Express, and databases on the backend — and I'm always learning,
+            always pushing myself to get better. <br/> <br/>
+          </p>
+          <p>
+            I care deeply about code that's
+            not just functional but readable and maintainable. To me, good code
+            is something the next developer can pick up and understand without a
+            struggle, and I hold myself to that standard on every project I
+            touch. <br/> <br/>
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new technologies and
+            building personal projects that keep me sharp. I believe the best
+            way to grow is to keep shipping, keep questioning, and keep raising
+            the bar on what I can build.
           </p>
         </div>
         <div className="right">

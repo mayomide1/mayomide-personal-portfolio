@@ -1,15 +1,9 @@
-/* =========================================================
-   Post page
-   (card grid + card look live in Projects.css)
-   ========================================================= */
-
 .post-page {
   max-width: 1200px;
   margin: 0 auto;
   padding: 40px 24px;
 }
 
-/* ---------- Header row: "Posts" + add button on one line ---------- */
 .post-header {
   display: flex;
   align-items: center;
@@ -50,10 +44,6 @@
   background-color: var(--accent-purple-hover);
   transform: translateY(-1px);
 }
-
-/* =========================================================
-   Modal: centred on screen, like a success / error message
-   ========================================================= */
 
 .modal-overlay {
   position: fixed;
@@ -124,10 +114,6 @@
   from { opacity: 0; transform: translateY(12px) scale(0.98); }
   to   { opacity: 1; transform: none; }
 }
-
-/* =========================================================
-   Form (sits inside the modal)
-   ========================================================= */
 
 .post-form {
   display: grid;
@@ -213,9 +199,6 @@
   border-color: var(--accent-purple);
 }
 
-/* =========================================================
-   Edit / Delete buttons on each card
-   ========================================================= */
 
 .project-cards .project-card a:has(+ .post-actions) {
   margin-bottom: 10px;
@@ -247,10 +230,6 @@
   color: #f87171;
   border-color: #f87171;
 }
-
-/* =========================================================
-   Responsive
-   ========================================================= */
 
 @media (max-width: 640px) {
   .post-page {
