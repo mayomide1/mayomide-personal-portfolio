@@ -41,6 +41,10 @@
   gap: 20px;
 }
 
+#home .buttons a{
+  text-decoration: none;
+}
+
 #home .buttons button {
   width: fit-content;
   padding: 10px;
@@ -144,14 +148,12 @@
   }
 
   #home .buttons button {
-    transform: translate(0);
     width: 150px;
     font-size: 16px;
   }
 
   #home .left .image {
     width: 70%;
-    transform: translate(0);
   }
 
   #home .left .image img {

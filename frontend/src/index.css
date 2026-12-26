@@ -236,7 +236,6 @@ ul li a:hover {
   }
 
   .nav-bar p {
-    transform: translate(0);
     font-size: 20px;
     width: 100%;
     justify-content: center;
