@@ -5,12 +5,20 @@
   margin: 20px;
 }
 
+
 .social-icons {
   border: 1px solid var(--accent-purple);
+  color: var(--text-primary);
   border-radius: 30%;
   padding: 5px;
   display: flex;
   align-items: center;
   transform: translateX(20px) scale(1.05);
   transition: all 0.3s ease-in-out;
+}
+
+#contact .socials a,
+#contact .socials a:visited {
+  color: var(--text-primary);
+  text-decoration: none;
 }
