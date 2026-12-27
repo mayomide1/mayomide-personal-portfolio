@@ -6,27 +6,6 @@ import { BsBoxArrowUpRight } from "react-icons/bs";
 import { VscFolderActive } from "react-icons/vsc";
 const api = import.meta.env.VITE_API_URL;
 
-const Projects = () => {
-  const [projects, setProjects] = useState([]);
-  const [loading, setLoading] = useState(false);
-
-  async function handleRenderPosts() {
-    try {
-      setLoading(true);
-      const response = await axios.get(`${api}/posts`);
-      console.log(response.data);
-      setProjects(response.data);
-    } catch (error) {
-      console.error(error);
-    } finally {
-      setLoading(false);
-    }
-  }
-
-  useEffect(() => {
-    handleRenderPosts();
-  }, []);
-
   const PROJECTS = [
     {
       img: "https://res.cloudinary.com/djp0xcpzx/image/upload/WhatsApp_Image_2026-11-28_at_1.00.57_PM_h6uvw3.jpg",
@@ -101,6 +80,28 @@ const Projects = () => {
       link: "https://tic-tac-toe-alpha-one-23.vercel.app/",
     },
   ];
+
+const Projects = () => {
+  const [projects, setProjects] = useState(PROJECTS);
+  const [loading, setLoading] = useState(false);
+
+  async function handleRenderPosts() {
+    try {
+      setLoading(true);
+      const response = await axios.get(`${api}/posts`);
+      console.log(response.data);
+      setProjects(response.data);
+    } catch (error) {
+      console.error(error);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    handleRenderPosts();
+  }, []);
+
   return (
     <>
       <h2 className="about-text">
@@ -114,20 +115,7 @@ const Projects = () => {
       </h1>
 
       <div className="project-cards">
-        {loading
-          ? PROJECTS.map((project, index) => {
-              return (
-                <div className="project-card" key={index}>
-                  <img src={project.img} />
-                  <p>{project.title}</p>
-                  <p>{project.description}</p>
-                  <a href={project.link} target="_blank">
-                    <button>Check Live Demo</button>
-                  </a>
-                </div>
-              );
-            })
-          : projects.map((post) => {
+        {projects.map((post) => {
               return (
                 <div className="project-card" key={post._id}>
                   <img src={post.imgUrl} />
