@@ -8,13 +8,13 @@ const api = import.meta.env.VITE_API_URL;
 
   const PROJECTS = [
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/WhatsApp_Image_2026-11-28_at_1.00.57_PM_h6uvw3.jpg",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/WhatsApp_Image_2026-11-28_at_1.00.57_PM_h6uvw3.jpg",
       title: "Kobo",
       description: `Kobo is a full-stack finance tracker designed to seamlessly log income and expenses, track real-time balance, and manage their account.`,
       link: "https://kobo-xyz.vercel.app/",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/Eod-balancing_x1wc8m.png",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/Eod-balancing_x1wc8m.png",
       title: "EOD Balancing",
       description: `EOD Balancing is a simple cash and POS balancing tool designed to help businesses track daily cash capital, 
         sales, POS transactions, remaining balances, and profit or loss. 
@@ -22,7 +22,7 @@ const api = import.meta.env.VITE_API_URL;
       link: "https://eod-balancing.vercel.app/",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/v1795868781/binge-tracker_gezhcc.png",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/v1795868781/binge-tracker_gezhcc.png",
       title: "Binge Tracker",
       description: `Binge Tracker is a simple web app for keeping track of TV shows and
             episodes watched. Users can add shows, record episode counts, search
@@ -31,7 +31,7 @@ const api = import.meta.env.VITE_API_URL;
       link: "#",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/EventEase_fg32m5.jpg",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/EventEase_fg32m5.jpg",
       title: "EventEase",
       description: `EventEase is a full-featured, web-based event ticketing and
             management platform I built specifically for campus and small-scale
@@ -41,7 +41,7 @@ const api = import.meta.env.VITE_API_URL;
       link: "#",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/devfinder_nmb4xb.png",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/devfinder_nmb4xb.png",
       title: "DevFinder",
       description: `DevFinder is a responsive website that allows you to instantly
             discover any developer's GitHub profile. Simply enter the GitHub
@@ -52,7 +52,7 @@ const api = import.meta.env.VITE_API_URL;
       link: "https://dev-finder-com.vercel.app/",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/movie-app_n0iy9e.png",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/movie-app_n0iy9e.png",
       title: "FilmSpot",
       description: `FilmSpot is a movie discovery web application that allows users to
             explore both newly released and older movies. It integrates with a
@@ -61,7 +61,7 @@ const api = import.meta.env.VITE_API_URL;
       link: "https://film-spot-1.vercel.app/",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/weather-app_uoeb4r.jpg",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/weather-app_uoeb4r.jpg",
       title: "Weather App",
       description: `A responsive weather application that allows users to search for any
             city and view real-time weather information such as temperature,
@@ -71,7 +71,7 @@ const api = import.meta.env.VITE_API_URL;
       link: "https://weather-check-1.vercel.app/",
     },
     {
-      img: "https://res.cloudinary.com/djp0xcpzx/image/upload/tic-tac-toe_ctqiwc.png",
+      imgUrl: "https://res.cloudinary.com/djp0xcpzx/image/upload/tic-tac-toe_ctqiwc.png",
       title: "TicTacToe Game",
       description: `A classic Tic Tac Toe game built with React. Play against the
             computer in a clean, minimal and responsive interface. Built to
